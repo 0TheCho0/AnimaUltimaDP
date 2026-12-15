@@ -18,6 +18,9 @@ execute if score #total_deaths au_data matches 46 run scoreboard players add #ad
 # Add to remaining storm ticks
 scoreboard players operation #storm_ticks au_data += #added_ticks au_data
 
+# Asegurar que advance_weather esté bloqueado durante la tormenta
+gamerule advance_weather false
+
 # Ensure weather is thunder
 weather thunder 1000000
 
@@ -33,4 +36,3 @@ scoreboard players operation #storm_minutes au_data /= #const_1200 au_data
 tellraw @a ["",{"text":"⚡ ","color":"gold","bold":true},{"text":"[Vaho Demoníaco] ","color":"dark_red","bold":true},{"text":"¡Un jugador ha muerto durante la tormenta! Se han añadido +","color":"red"},{"score":{"name":"#added_minutes","objective":"au_data"},"color":"yellow","bold":true},{"text":" minutos a la tempestad.\n","color":"red"},{"text":"⏳ Tiempo restante total: ","color":"gray"},{"score":{"name":"#storm_minutes","objective":"au_data"},"color":"yellow","bold":true},{"text":" minutos.","color":"gray"}]
 
 playsound minecraft:entity.lightning_bolt.thunder ambient @a ~ ~ ~ 1000 0.8
-

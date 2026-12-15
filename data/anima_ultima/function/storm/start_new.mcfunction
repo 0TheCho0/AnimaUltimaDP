@@ -17,6 +17,9 @@ scoreboard players set #const_12000 au_data 12000
 scoreboard players operation #thresh_ticks au_data *= #const_12000 au_data
 scoreboard players operation #storm_ticks au_data += #thresh_ticks au_data
 
+# Bloquear avance natural del clima para que dormir no lo limpie
+gamerule advance_weather false
+
 # Set weather to thunder
 weather thunder 1000000
 
@@ -29,4 +32,3 @@ tellraw @a ["",{"text":"⚡ ","color":"gold","bold":true},{"text":"[Vaho Demoní
 
 playsound minecraft:entity.lightning_bolt.thunder ambient @a ~ ~ ~ 1000 0.8
 playsound minecraft:entity.wither.ambient ambient @a ~ ~ ~ 1000 0.6
-

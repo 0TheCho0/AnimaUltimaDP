@@ -4,8 +4,8 @@
 # Tormenta: Resistencia 4, Velocidad 3
 # ============================================================
 
-# Paso 1: Invocar lobo con NBT básico
-summon wolf ~ ~ ~ {variant:"minecraft:black",Angry:1b,anger_end_time:9999999999L,AngerTime:999999,CustomName:'\u00A74\u00A7lChupacabras',CustomNameVisible:1b,PersistenceRequired:1b,Tags:["au_chupacabras","au_chupacabras_new"]}
+# Paso 1: Invocar lobo con NBT básico (Silent:1b para apagar sonidos de perro vanilla)
+summon wolf ~ ~ ~ {variant:"minecraft:black",Silent:1b,Angry:1b,anger_end_time:9999999999L,AngerTime:999999,CustomName:'\u00A74\u00A7lChupacabras',CustomNameVisible:1b,PersistenceRequired:1b,Tags:["au_chupacabras","au_chupacabras_new"]}
 
 # Paso 2: Configurar Vida Máxima a 200 HP usando un Modificador de Atributo.
 # SOLUCIÓN AL BUG MC-278994:
@@ -26,7 +26,7 @@ effect give @e[type=wolf,tag=au_chupacabras_new,limit=1,sort=nearest] instant_he
 
 # Step 4: Apply initial effects
 # Strength II (amplifier 1), Resistance III (amplifier 2), Speed II (amplifier 1)
-effect give @e[type=wolf,tag=au_chupacabras_new,limit=1,sort=nearest] strength 999999 3 true
+effect give @e[type=wolf,tag=au_chupacabras_new,limit=1,sort=nearest] strength 999999 2 true
 effect give @e[type=wolf,tag=au_chupacabras_new,limit=1,sort=nearest] resistance 999999 3 true
 effect give @e[type=wolf,tag=au_chupacabras_new,limit=1,sort=nearest] speed 999999 2 true
 
@@ -40,8 +40,8 @@ tag @e[type=wolf,tag=au_chupacabras_new] remove au_chupacabras_new
 # Efectos visuales y de sonido
 particle minecraft:smoke ~ ~0.5 ~ 0.6 0.6 0.6 0.05 40
 particle minecraft:soul_fire_flame ~ ~0.5 ~ 0.4 0.4 0.4 0.02 20
-playsound minecraft:entity.wolf.growl hostile @a ~ ~ ~ 2 0.5
-playsound minecraft:entity.wither.ambient hostile @a ~ ~ ~ 1.5 0.7
+playsound minecraft:entity.fox.screech hostile @a ~ ~ ~ 3 1.15
+playsound minecraft:entity.fox.aggro hostile @a ~ ~ ~ 2 1.10
 
 # Alerta en chat
 tellraw @a[distance=..32] ["",{"text":"☠ ","color":"dark_red","bold":true},{"text":"[El Chupacabras] ","color":"red","bold":true},{"text":"¡Una bestia oscura emerge sedienta de sangre tras la matanza!","color":"dark_red","italic":true}]

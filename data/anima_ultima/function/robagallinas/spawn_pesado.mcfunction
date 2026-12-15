@@ -1,0 +1,2 @@
+# Robagallinas Pesado: Zombie 1.5x más grande con Hacha de Piedra, Fuerza 1 y Resistencia 3 sobre pollo (Vel 3, Res 3)
+summon minecraft:chicken ~ ~ ~ {IsChickenJockey:1b,Tags:["au_rg_chicken"],Passengers:[{id:"minecraft:zombie",CustomName:'\u00A74\u00A7lRobagallinas Pesado',CustomNameVisible:1b,Attributes:[{id:"minecraft:scale",base:1.5}],Tags:["au_robagallinas","au_rg_pesado","au_rg_checked","au_day11_checked","au_checked"],drop_chances:{mainhand:0.0f},equipment:{mainhand:{id:"minecraft:stone_axe",count:1}}}]}
