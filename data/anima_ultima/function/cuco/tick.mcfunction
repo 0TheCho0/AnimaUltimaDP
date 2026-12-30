@@ -29,6 +29,5 @@ execute as @e[type=wither_skeleton,tag=au_cuco] if score @s au_cuco_sound matche
 # 7. Comprobar y ejecutar Paso Sombrío (teletransporte por distancia o desnivel)
 execute as @e[type=wither_skeleton,tag=au_cuco] at @s run function anima_ultima:cuco/check_teleport
 
-# 8. Buffs de tormenta (Resistencia 2 y Fuerza 1 cuando #storm_ticks >= 1)
+# 8. Buffs de tormenta (Resistencia 2 cuando #storm_ticks >= 1)
 execute if score #storm_ticks au_data matches 1.. as @e[type=wither_skeleton,tag=au_cuco] run effect give @s resistance 2 1 true
-execute if score #storm_ticks au_data matches 1.. as @e[type=wither_skeleton,tag=au_cuco] run effect give @s strength 2 0 true

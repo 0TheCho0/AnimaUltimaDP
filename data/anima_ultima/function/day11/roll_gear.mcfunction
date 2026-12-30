@@ -11,7 +11,6 @@ execute if entity @s[tag=!au_ciguapa,type=minecraft:drowned] run function anima_
 execute if entity @s[tag=!au_ciguapa,type=minecraft:zombie_villager] run function anima_ultima:day11/roll_melee
 execute if entity @s[tag=!au_ciguapa,type=minecraft:zombified_piglin] run function anima_ultima:day11/roll_melee
 execute if entity @s[tag=!au_ciguapa,type=minecraft:piglin_brute] run function anima_ultima:day11/roll_melee
-execute if entity @s[tag=!au_ciguapa,type=minecraft:vindicator] run function anima_ultima:day11/roll_melee
 execute if entity @s[tag=!au_ciguapa,type=minecraft:wither_skeleton] run function anima_ultima:day11/roll_melee
 
 # 2. Armas a distancia: Arco / Ballesta (45% prob., excluye Ciguapas)

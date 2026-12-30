@@ -2,8 +2,9 @@
 # Paso Sombrío (Shadow Step) Teleport for El Cuco
 # ============================================================
 
-# Resetear cooldown del Paso Sombrío (al menos 2 segundos / 40 ticks)
+# Resetear cooldown del Paso Sombrío (10s / 200 ticks) y sortear nuevo rango (10..20)
 scoreboard players set @s au_data 0
+execute store result score @s au_cuco_range run random value 10..20
 
 # Efectos en la posición de salida
 particle minecraft:large_smoke ~ ~1 ~ 0.4 0.7 0.4 0.05 30

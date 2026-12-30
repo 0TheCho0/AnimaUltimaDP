@@ -6,8 +6,9 @@
 # --- Maintain hostility ---
 # Keep anger maxed so the wolf never calms down
 execute as @e[type=wolf,tag=au_chupacabras] run data modify entity @s anger_end_time set value 9999999999L
-# Re-target nearest survival player (in case original target dies/disconnects)
-execute as @e[type=wolf,tag=au_chupacabras] at @s run data modify entity @s angry_at set from entity @p[gamemode=!creative,gamemode=!spectator] UUID
+# Re-target nearest dummy (if within 16 blocks) or nearest survival player
+execute as @e[type=wolf,tag=au_chupacabras] at @s if entity @e[type=minecraft:iron_golem,tag=au_dummy,distance=..16] run data modify entity @s angry_at set from entity @e[type=minecraft:iron_golem,tag=au_dummy,distance=..16,limit=1,sort=nearest] UUID
+execute as @e[type=wolf,tag=au_chupacabras] at @s unless entity @e[type=minecraft:iron_golem,tag=au_dummy,distance=..16] run data modify entity @s angry_at set from entity @p[gamemode=!creative,gamemode=!spectator] UUID
 
 # --- Base effects (always active) ---
 # Strength II (amplifier 1)
